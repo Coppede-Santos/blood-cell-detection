@@ -1,3 +1,17 @@
+---
+license: mit
+task_categories:
+- object-detection
+- image-classification
+language:
+- en
+tags:
+- blood
+- medical
+pretty_name: Blood Cell Detection Dataset
+size_categories:
+- n<1K
+---
 # Blood Cell Detection Dataset
 
 ## Introduction
